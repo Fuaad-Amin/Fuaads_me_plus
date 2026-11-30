@@ -1328,8 +1328,7 @@ code {
   min-width: 0;
 }
 
-.notes-page .note-entry-copy h3,
-.notes-page .note-entry-copy h4 {
+.notes-page .note-entry-copy h3 {
   margin: 0 0 6px;
 
   color: var(--accent);
@@ -1337,6 +1336,19 @@ code {
   font-size: clamp(1.3rem, 2.5vw, 1.65rem);
   font-weight: 700;
   line-height: 1.25;
+
+  overflow-wrap: anywhere;
+}
+
+.notes-page .note-entry-copy h4 {
+  margin: 0 0 6px;
+
+  color: var(--primary);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 25px 0 8px;
 
   overflow-wrap: anywhere;
 }
@@ -1432,4 +1444,8 @@ $$LATEX GOES HERE$$
   text-align: center !important;
   color:
     var(--text-secondary);
+}
+
+.note-entry-copy .about-copy {
+    max-width: 100%;
 }
